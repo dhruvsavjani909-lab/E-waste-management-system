@@ -1,0 +1,22 @@
+========================================
+       E-WASTE MANAGEMENT REPORT
+========================================
+
+Total Products       : 1
+Total E-Waste Weight : 2 kg
+
+----------------------------------------
+WASTE CLASSIFICATION
+----------------------------------------
+Reusable             : 0
+Repairable           : 0
+Recoverable          : 0
+Recyclable           : 1
+
+----------------------------------------
+RECOVERY INFORMATION
+----------------------------------------
+Estimated Recovery Value : Rs. 100
+Hazardous Components    : 0
+
+========================================
